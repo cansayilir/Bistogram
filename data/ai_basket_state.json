@@ -667,6 +667,14 @@
       "tahmini_vade": "4-8 ay",
       "toplam_puan": 73.68064203680642,
       "gerekce": "Momentum 25, Kâr Trendi 10, Değerleme 19, Haber 20 puan — toplam 74/100"
+    },
+    "AKFYE": {
+      "eklenme_tarihi": "2026-12-10",
+      "hedef_alim_fiyati": 2.462799892425537,
+      "hedef_satis_fiyati": 2.9061038730621336,
+      "tahmini_vade": "4-8 ay",
+      "toplam_puan": 67.5062901873078,
+      "gerekce": "Momentum 24, Kâr Trendi 10, Değerleme 13, Haber 20 puan — toplam 68/100"
     }
   },
   "closed": [
@@ -691,5 +699,5 @@
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 20, Haber 20 puan — toplam 70/100"
     }
   ],
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }
