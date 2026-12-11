@@ -675,6 +675,14 @@
       "tahmini_vade": "4-8 ay",
       "toplam_puan": 67.5062901873078,
       "gerekce": "Momentum 24, Kâr Trendi 10, Değerleme 13, Haber 20 puan — toplam 68/100"
+    },
+    "KCAER": {
+      "eklenme_tarihi": "2026-12-11",
+      "hedef_alim_fiyati": 8.59760040283203,
+      "hedef_satis_fiyati": 9.629312451171876,
+      "tahmini_vade": "6-12 ay",
+      "toplam_puan": 54.24242424242424,
+      "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 4, Haber 20 puan — toplam 54/100"
     }
   },
   "closed": [
@@ -699,5 +707,5 @@
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 20, Haber 20 puan — toplam 70/100"
     }
   ],
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }
