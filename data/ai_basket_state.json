@@ -683,6 +683,30 @@
       "tahmini_vade": "6-12 ay",
       "toplam_puan": 54.24242424242424,
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 4, Haber 20 puan — toplam 54/100"
+    },
+    "TCELL": {
+      "eklenme_tarihi": "2026-12-19",
+      "hedef_alim_fiyati": 77.59700286865234,
+      "hedef_satis_fiyati": 91.56446338500976,
+      "tahmini_vade": "4-8 ay",
+      "toplam_puan": 73.45509893455099,
+      "gerekce": "Momentum 22, Kâr Trendi 20, Değerleme 11, Haber 20 puan — toplam 73/100"
+    },
+    "TAVHL": {
+      "eklenme_tarihi": "2026-12-19",
+      "hedef_alim_fiyati": 267.195,
+      "hedef_satis_fiyati": 315.2901,
+      "tahmini_vade": "4-8 ay",
+      "toplam_puan": 71.49577971495779,
+      "gerekce": "Momentum 25, Kâr Trendi 20, Değerleme 7, Haber 20 puan — toplam 71/100"
+    },
+    "OTKAR": {
+      "eklenme_tarihi": "2026-12-19",
+      "hedef_alim_fiyati": 274.12,
+      "hedef_satis_fiyati": 307.0144,
+      "tahmini_vade": "6-12 ay",
+      "toplam_puan": 49.696969696969695,
+      "gerekce": "Momentum 10, Kâr Trendi 10, Değerleme 10, Haber 20 puan — toplam 50/100"
     }
   },
   "closed": [
@@ -707,5 +731,5 @@
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 20, Haber 20 puan — toplam 70/100"
     }
   ],
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }
