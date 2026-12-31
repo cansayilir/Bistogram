@@ -707,6 +707,14 @@
       "tahmini_vade": "6-12 ay",
       "toplam_puan": 49.696969696969695,
       "gerekce": "Momentum 10, Kâr Trendi 10, Değerleme 10, Haber 20 puan — toplam 50/100"
+    },
+    "KARSN": {
+      "eklenme_tarihi": "2026-12-31",
+      "hedef_alim_fiyati": 5.447200050354004,
+      "hedef_satis_fiyati": 6.100864056396485,
+      "tahmini_vade": "6-12 ay",
+      "toplam_puan": 57.523887523887524,
+      "gerekce": "Momentum 13, Kâr Trendi 20, Değerleme 5, Haber 20 puan — toplam 58/100"
     }
   },
   "closed": [
@@ -731,5 +739,5 @@
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 20, Haber 20 puan — toplam 70/100"
     }
   ],
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }
