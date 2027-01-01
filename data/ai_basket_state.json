@@ -715,6 +715,14 @@
       "tahmini_vade": "6-12 ay",
       "toplam_puan": 57.523887523887524,
       "gerekce": "Momentum 13, Kâr Trendi 20, Değerleme 5, Haber 20 puan — toplam 58/100"
+    },
+    "EGGUB": {
+      "eklenme_tarihi": "2027-01-01",
+      "hedef_alim_fiyati": 65.86799865722656,
+      "hedef_satis_fiyati": 73.77215849609377,
+      "tahmini_vade": "6-12 ay",
+      "toplam_puan": 47.017268445839875,
+      "gerekce": "Momentum 22, Kâr Trendi 0, Değerleme 5, Haber 20 puan — toplam 47/100"
     }
   },
   "closed": [
@@ -739,5 +747,5 @@
       "gerekce": "Momentum 20, Kâr Trendi 10, Değerleme 20, Haber 20 puan — toplam 70/100"
     }
   ],
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }
