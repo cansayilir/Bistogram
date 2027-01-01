@@ -1,27 +1,27 @@
 {
   "basket": [
     "TKFEN",
-    "TCKRC",
-    "RYSAS",
-    "ASELS",
-    "TUPRS",
     "AHGAZ",
-    "ASTOR",
-    "KRDMD",
-    "ISDMR",
-    "BRSAN",
-    "CCOLA",
-    "ENJSA",
-    "AKCNS",
-    "GLYHO",
+    "TCKRC",
+    "RYGYO",
+    "TUPRS",
+    "YEOTK",
     "ENERY",
+    "RYSAS",
+    "CCOLA",
+    "ASELS",
+    "KRDMD",
     "BIMAS",
     "AYGAZ",
+    "ATATP",
+    "ARDYZ",
     "EREGL",
-    "TRGYO",
-    "RGYAS"
+    "ENJSA",
+    "GLYHO",
+    "BRSAN",
+    "THYAO"
   ],
-  "last_rebalanced": "2026-12-02",
+  "last_rebalanced": "2027-01-01",
   "history": [
     {
       "date": "2026-07-18",
@@ -218,6 +218,40 @@
         "HALKB",
         "TRALT",
         "TRMET"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "tut": [
+        "AHGAZ",
+        "ASELS",
+        "AYGAZ",
+        "BIMAS",
+        "BRSAN",
+        "CCOLA",
+        "ENERY",
+        "ENJSA",
+        "EREGL",
+        "GLYHO",
+        "KRDMD",
+        "RYSAS",
+        "TCKRC",
+        "TKFEN",
+        "TUPRS"
+      ],
+      "ekle": [
+        "ARDYZ",
+        "ATATP",
+        "RYGYO",
+        "THYAO",
+        "YEOTK"
+      ],
+      "sat": [
+        "AKCNS",
+        "ASTOR",
+        "ISDMR",
+        "RGYAS",
+        "TRGYO"
       ]
     }
   ]
